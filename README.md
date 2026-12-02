@@ -112,6 +112,31 @@ The Figure 2 proof companion for **The Hypothesis Surface: An Operational Episte
 
 ApparentOrigin links to those archived artifacts rather than republishing duplicate copies.
 
+## Related cosmological work — conformal cyclic cosmology
+
+Roger Penrose's conformal cyclic cosmology (CCC) is a historical and
+mathematical near-cousin of Apparent-Origin Cosmology (AOC). CCC proposes
+that the future conformal boundary of one cosmic aeon joins the conformally
+rescaled Big Bang boundary of the next. A Big Bang can therefore mark the
+beginning of an aeon without being the beginning of all physical history.
+
+The intersection with AOC is the distinction between an apparent beginning
+and an ontological beginning. The mechanisms are not identified: CCC posits
+a specific physical conformal continuation, whereas AOC investigates
+observer-bounded reconstruction and its extremal boundaries. CCC does not
+derive the apparatus-bound `K` or establish AOC's operator-residue claims.
+
+- Penrose, R. (2006). [*Before the Big Bang: an Outrageous Solution to a Profound Cosmological Puzzle*](https://pirsa.org/06090005). Perimeter Institute, September 12. DOI: [10.48660/06090005](https://doi.org/10.48660/06090005).
+- Penrose, R. (2010). *Cycles of Time: An Extraordinary New View of the Universe*. Bodley Head.
+- Penrose, R. (2014). [*On the Gravitization of Quantum Mechanics 2: Conformal Cyclic Cosmology*](https://doi.org/10.1007/s10701-013-9763-z). *Foundations of Physics*, 44, 873–890 (especially Figures 5–6).
+
+Discussion pointer (2026-12-02): [video that prompted revisiting Penrose's work](https://www.youtube.com/watch?v=M_cSeqG8PEk). Its authorship and transcript were not independently verified; the primary sources above carry the scientific attribution.
+
+**Claim boundary:** CCC is a related proposal, not empirical evidence for
+AOC or for a Jubilee recurrence. The AOC proof spine and empirical burdens
+remain unchanged; see [the canonical proof](docs/apparent_origin_canonical_proof.md)
+and [forbidden simplifications](docs/forbidden_simplifications.md).
+
 ## Repository layout
 
 - `src/` — bounded acquisition and analysis code.
